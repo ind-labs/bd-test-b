@@ -4,7 +4,7 @@ namespace bdtest.b
 pub fn summary(ids: [u64]) -> str {
     let out = ""
     for id in ids {
-        out.push(bdtest.a.describe(bdtest.a.make(id, "b")))
+        out.push(bdtest.a.describe(bdtest.a.make(id, "b", "b")))
         out.push("\n")
     }
     out
