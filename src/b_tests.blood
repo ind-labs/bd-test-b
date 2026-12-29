@@ -1,0 +1,5 @@
+namespace bdtest.b
+
+test "summary lists every id" {
+    assert summary([1, 2]) == "#1 b\n#2 b\n"
+}

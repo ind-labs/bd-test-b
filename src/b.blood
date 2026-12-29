@@ -1,0 +1,19 @@
+namespace bdtest.b
+
+/// One line per id, using bdtest.a's interface.
+pub fn summary(ids: [u64]) -> str {
+    let out = ""
+    for id in ids {
+        out.push(bdtest.a.describe(bdtest.a.make(id, "b")))
+        out.push("\n")
+    }
+    out
+}
+
+/// Terminal application.
+pub fn main() -> u8 {
+    provide { std.sys.Host } {
+        std.sys.Stdio.eprintln(summary([1, 2]).trim())
+    }
+    0
+}
